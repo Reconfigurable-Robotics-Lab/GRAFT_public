@@ -1,0 +1,41 @@
+run_id,csv_index,status,solved,first_success_iteration,num_llm_calls,num_search_simulations,num_confirmation_simulations,final_configuration_file,last_collisions,error_type,error_message,task_finished_at
+nonpreh_dic_gen_40_rep4,0,completed,True,1,2,2,2,robot_command_csv0_iter1.json,[],,,2026-08-10T16:11:28.307668+02:00
+nonpreh_dic_gen_40_rep4,1,completed,True,4,5,5,2,robot_command_csv1_iter4.json,[],,,2026-08-10T16:53:13.833435+02:00
+nonpreh_dic_gen_40_rep4,2,completed,True,1,2,2,2,robot_command_csv2_iter1.json,[],,,2026-08-10T16:03:42.346743+02:00
+nonpreh_dic_gen_40_rep4,3,completed,True,4,5,5,2,robot_command_csv3_iter4.json,[],,,2026-08-10T16:24:16.522284+02:00
+nonpreh_dic_gen_40_rep4,4,completed,False,,10,10,0,,"[['4_top_plate', '5_top_plate'], ['4_motor_seat', '5_top_plate'], ['0_motor_seat', '1_top_plate']]",,,2026-08-10T17:50:34.631236+02:00
+nonpreh_dic_gen_40_rep4,5,completed,True,1,2,2,2,robot_command_csv5_iter1.json,[],,,2026-08-10T16:02:58.150771+02:00
+nonpreh_dic_gen_40_rep4,6,completed,True,0,1,1,2,robot_command_csv6_iter0.json,[],,,2026-08-10T15:59:47.365771+02:00
+nonpreh_dic_gen_40_rep4,7,completed,True,5,6,6,2,robot_command_csv7_iter5.json,[],,,2026-08-10T16:19:07.745308+02:00
+nonpreh_dic_gen_40_rep4,8,completed,False,,10,10,0,,"[['0_top_plate', '1_top_plate'], ['3_top_plate', '4_top_plate'], ['2_top_plate', '3_top_plate'], ['1_top_plate', '2_top_plate']]",,,2026-08-10T17:44:11.377907+02:00
+nonpreh_dic_gen_40_rep4,9,completed,False,,10,10,0,,[],,,2026-08-10T16:28:40.638069+02:00
+nonpreh_dic_gen_40_rep4,10,completed,False,,10,10,0,,"[['4_top_plate', '5_top_plate'], ['2_top_plate', '5_top_plate']]",,,2026-08-10T16:30:50.937898+02:00
+nonpreh_dic_gen_40_rep4,11,completed,True,4,5,5,2,robot_command_csv11_iter4.json,[],,,2026-08-10T16:17:48.304809+02:00
+nonpreh_dic_gen_40_rep4,12,completed,True,1,2,2,2,robot_command_csv12_iter1.json,[],,,2026-08-10T16:01:48.060980+02:00
+nonpreh_dic_gen_40_rep4,13,completed,False,,10,10,0,,[],,,2026-08-10T16:24:03.639040+02:00
+nonpreh_dic_gen_40_rep4,14,completed,True,2,3,3,2,robot_command_csv14_iter2.json,[],,,2026-08-10T16:08:02.718500+02:00
+nonpreh_dic_gen_40_rep4,15,completed,True,1,2,2,2,robot_command_csv15_iter1.json,[],,,2026-08-10T16:07:39.739223+02:00
+nonpreh_dic_gen_40_rep4,16,completed,False,,10,10,2,,"[['0_top_plate', '1_top_plate']]",,,2026-08-10T16:37:24.806169+02:00
+nonpreh_dic_gen_40_rep4,17,completed,False,,10,10,0,,"[['4_top_plate', '5_top_plate'], ['3_top_plate', '4_top_plate'], ['2_top_plate', '3_top_plate'], ['5_top_plate', '6_top_plate'], ['0_top_plate', '1_top_plate'], ['1_top_plate', '2_top_plate']]",,,2026-08-10T16:43:39.702244+02:00
+nonpreh_dic_gen_40_rep4,18,completed,True,0,1,1,2,robot_command_csv18_iter0.json,[],,,2026-08-10T16:04:52.608879+02:00
+nonpreh_dic_gen_40_rep4,19,completed,True,1,2,2,2,robot_command_csv19_iter1.json,[],,,2026-08-10T16:12:18.965434+02:00
+nonpreh_dic_gen_40_rep4,20,completed,True,2,3,3,2,robot_command_csv20_iter2.json,[],,,2026-08-10T16:16:39.723950+02:00
+nonpreh_dic_gen_40_rep4,21,completed,False,,10,10,0,,"[['3_top_plate', '6_top_plate'], ['0_top_plate', '6_top_plate'], ['3_top_plate', '7_top_plate'], ['6_top_plate', '7_top_plate'], ['1_top_plate', '8_top_plate']]",,,2026-08-10T16:43:40.556804+02:00
+nonpreh_dic_gen_40_rep4,22,completed,True,9,10,10,2,robot_command_csv22_iter9.json,[],,,2026-08-10T16:25:21.900568+02:00
+nonpreh_dic_gen_40_rep4,23,completed,True,1,2,2,2,robot_command_csv23_iter1.json,[],,,2026-08-10T16:07:23.406407+02:00
+nonpreh_dic_gen_40_rep4,24,completed,False,,10,10,0,,"[['0_top_plate', '1_top_plate'], ['3_top_plate', '5_top_plate']]",,,2026-08-10T16:32:56.732711+02:00
+nonpreh_dic_gen_40_rep4,25,completed,True,1,2,2,2,robot_command_csv25_iter1.json,[],,,2026-08-10T16:07:31.015064+02:00
+nonpreh_dic_gen_40_rep4,26,completed,True,2,3,3,2,robot_command_csv26_iter2.json,[],,,2026-08-10T16:14:37.196594+02:00
+nonpreh_dic_gen_40_rep4,27,completed,True,0,1,1,2,robot_command_csv27_iter0.json,[],,,2026-08-10T15:59:56.718493+02:00
+nonpreh_dic_gen_40_rep4,28,completed,True,6,7,7,2,robot_command_csv28_iter6.json,[],,,2026-08-10T16:19:56.478740+02:00
+nonpreh_dic_gen_40_rep4,29,completed,True,1,2,2,2,robot_command_csv29_iter1.json,[],,,2026-08-10T16:02:23.030756+02:00
+nonpreh_dic_gen_40_rep4,30,completed,False,,10,10,0,,"[['0_top_plate', '1_top_plate'], ['2_top_plate', '3_top_plate']]",,,2026-08-10T16:33:25.425562+02:00
+nonpreh_dic_gen_40_rep4,31,completed,True,4,5,5,4,robot_command_csv31_iter4.json,[],,,2026-08-10T16:21:00.933043+02:00
+nonpreh_dic_gen_40_rep4,32,completed,True,3,4,4,2,robot_command_csv32_iter3.json,[],,,2026-08-10T16:08:28.344722+02:00
+nonpreh_dic_gen_40_rep4,33,completed,True,3,4,4,2,robot_command_csv33_iter3.json,[],,,2026-08-10T16:18:34.188642+02:00
+nonpreh_dic_gen_40_rep4,34,completed,True,1,2,2,2,robot_command_csv34_iter1.json,[],,,2026-08-10T16:08:04.348175+02:00
+nonpreh_dic_gen_40_rep4,35,completed,True,6,7,7,2,robot_command_csv35_iter6.json,[],,,2026-08-10T16:31:04.845143+02:00
+nonpreh_dic_gen_40_rep4,36,completed,True,0,1,1,2,robot_command_csv36_iter0.json,[],,,2026-08-10T16:01:48.145922+02:00
+nonpreh_dic_gen_40_rep4,37,completed,True,0,1,1,2,robot_command_csv37_iter0.json,[],,,2026-08-10T16:05:31.099041+02:00
+nonpreh_dic_gen_40_rep4,38,completed,True,2,3,3,2,robot_command_csv38_iter2.json,[],,,2026-08-10T16:11:55.453426+02:00
+nonpreh_dic_gen_40_rep4,39,completed,True,0,1,1,2,robot_command_csv39_iter0.json,[],,,2026-08-10T16:05:02.984726+02:00

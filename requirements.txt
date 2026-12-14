@@ -1,0 +1,10 @@
+# Compatibility ranges for the public code, not a reconstruction of the original experiment environment.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+matplotlib>=3.8,<4
+mujoco>=3.3,<5
+opencv-python>=4.9,<6
+jinja2>=3.1,<4
+glfw>=2.7,<3
+openai>=1.68,<4

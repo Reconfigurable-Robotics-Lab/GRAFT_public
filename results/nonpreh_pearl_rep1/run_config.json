@@ -1,0 +1,38 @@
+{
+  "run_id": "nonpreh_pearl_rep1",
+  "status": "completed",
+  "created_at": "2026-08-20T13:07:46.273014+02:00",
+  "output_directory": "results/nonpreh_pearl_rep1",
+  "condition": "pearl",
+  "manipulation_mode": "nonprehensile",
+  "retrieval_enabled": true,
+  "vector_store_id": null,
+  "model": "gpt-5-mini",
+  "prompt_version": "pearl-original-prompts-v1",
+  "prompt_sha256": "93adf260adea43369842e1c446911d76e3aa227388c43c3279452a6e768f2886",
+  "system_prompt_file": "system_prompt.txt",
+  "input_csv": "data/tasks/260526_structured_prompts_20_test_samples_nonpreh.csv",
+  "num_tasks": 20,
+  "max_iterations": 1,
+  "confirmation_seeds": [
+    1001,
+    1002
+  ],
+  "minimum_confirmation_passes": 1,
+  "search_seed_base": 100000,
+  "maximum_llm_attempts": 3,
+  "llm_retry_base_seconds": 2,
+  "output_files": {
+    "evaluations": "exploration_objects.csv",
+    "sorted_evaluations": "sorted.csv",
+    "episode_summary": "episode_summary.csv",
+    "conversation_logs": "conversation_logs",
+    "system_prompt": "system_prompt.txt"
+  },
+  "completed_tasks": 20,
+  "errored_tasks": 0,
+  "solved_tasks": 12,
+  "last_checkpoint_at": "2026-08-20T13:19:42.216707+02:00",
+  "completed_at": "2026-08-20T13:19:42.216739+02:00",
+  "public_release_note": "Private vector-store identifier removed; retrieval_enabled preserves the recorded condition. Original output paths were made relative. Bulk output files are omitted."
+}
