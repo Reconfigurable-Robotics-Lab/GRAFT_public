@@ -40,27 +40,9 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-The requirements describe compatible public-code dependencies, not the historical environment used to generate the saved results. MuJoCo rendering may require platform-specific graphics setup. Statistical analysis of the included results does not use MuJoCo or the OpenAI API.
+The requirements describe compatible public-code dependencies, not the historical environment used to generate the saved results. MuJoCo rendering may require platform-specific graphics setup.
 
-`requirements-tested.txt` pins the direct dependency versions used for this release's Python 3.12 / Windows checks. The release was checked by regenerating the aggregate plots, loading both manipulation-mode models and stepping their controllers, and verifying the upload SDK methods without API calls. New full-budget planning runs and live dictionary uploads were not executed during packaging.
-
-## Plot the reported results
-
-Run the commands below from this repository's root:
-
-```bash
-python -m scripts.plot_results
-```
-
-`scripts/plot_results.py` writes plots to `figures/` and prints aggregate statistics. It makes no API calls and runs no simulations.
-
-| Condition | Prehensile confirmed feasibility | Nonprehensile confirmed feasibility |
-| --- | ---: | ---: |
-| Earlier-prompt baseline | 0.0% | 20.0% |
-| Matched instruction-only control | 0.0% | 36.7% |
-| GRAFT | 81.7% | 61.7% |
-
-Each condition uses the same 20 held-out tasks per mode across three language-model repetitions. Offline generation uses the same 40 tasks per mode across three repetitions; final confirmed feasibility averages 76.7% and 74.2%, respectively. The historical `pearl` directory names are retained for traceability and correspond to GRAFT.
+`requirements-tested.txt` lists dependency versions checked with Python 3.12 on Windows.
 
 ## Run new experiments
 
